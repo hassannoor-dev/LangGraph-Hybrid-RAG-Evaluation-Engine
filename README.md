@@ -11,13 +11,19 @@
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-[**Live Interactive App**](https://your-app.vercel.app) • [**Live FastAPI Docs**](https://your-api.onrender.com/docs)
+[**Live Interactive App**](https://lang-graph-hybrid-rag-evaluation-en.vercel.app/) • [**Live FastAPI Docs**](https://langgraph-hybrid-rag-evaluation-engine.onrender.com/docs)
 
 ---
 
 ### Demo Walkthrough
 
-> Paste your GitHub-uploaded demo video link or embed URL right here after recording (`https://github.com/user-attachments/assets/...`)
+
+
+https://github.com/user-attachments/assets/1611897b-d7a4-4dd4-bce0-45f78e00d225
+
+
+
+
 
 </div>
 
